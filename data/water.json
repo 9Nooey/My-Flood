@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-02T07:55:05.807Z",
+  "timestamp": "2026-12-03T09:33:36.382Z",
   "overview": {
-    "bangSaiFlowRate": 2213,
+    "bangSaiFlowRate": 2181,
     "bangSaiStatus": "warning",
-    "seaLevelRise": "+1.65 ม. รทก.",
+    "seaLevelRise": "+1.63 ม. รทก.",
     "peakSeaTime": "18:45 น.",
     "rainStatus": "ตรวจพบเมฆฝนเบาบางบางพื้นที่"
   },
@@ -18,7 +18,7 @@
       "bypassRoute": "🚗 เส้นทางเลี่ยง: แนะนำเลี่ยงใช้ ถ.ชัยพฤกษ์ ข้ามสะพานพระราม 4 เข้า ถ.ราชพฤกษ์ หรือขึ้นทางพิเศษศรีรัชลงด่านเมืองทองธานี",
       "source": "สวพ.91 / สน.ทุ่งสองห้อง",
       "sourceUrl": "https://www.facebook.com/fm91trafficpro",
-      "timestamp": "2026-12-02T07:43:05.807Z"
+      "timestamp": "2026-12-03T09:21:36.382Z"
     },
     {
       "id": "TR_02",
@@ -30,7 +30,7 @@
       "bypassRoute": "🚗 เส้นทางเลี่ยง: ใช้ถนนบางนา-ตราด หรือขึ้นทางพิเศษบูรพาวิถี / ใช้ทางด่วนกาญจนาภิเษก (วงแหวนใต้) แทน",
       "source": "JS100 Radio / บก.จร.",
       "sourceUrl": "https://www.facebook.com/js100radio",
-      "timestamp": "2026-12-02T07:30:05.807Z"
+      "timestamp": "2026-12-03T09:08:36.382Z"
     },
     {
       "id": "TR_03",
@@ -42,7 +42,7 @@
       "bypassRoute": "🚗 เส้นทางเลี่ยง: ให้ใช้ทางหลวงหมายเลข 32 (ถนนสายเอเชีย) มุ่งหน้าเข้าเมืองอยุธยา ผ่านวงเวียนเจดีย์วัดสามปลื้มแทน",
       "source": "แขวงทางหลวงอยุธยา / ปภ.พระนครศรีอยุธยา",
       "sourceUrl": "https://www.facebook.com/chachoengsaoflood",
-      "timestamp": "2026-12-02T07:15:05.807Z"
+      "timestamp": "2026-12-03T08:53:36.382Z"
     },
     {
       "id": "TR_05",
@@ -54,7 +54,7 @@
       "bypassRoute": "🚗 เส้นทางเลี่ยง: ให้ใช้ถนนสุวรรณศร (ทล.33) และเลี่ยงเข้าตลาดใหม่กบินทร์บุรีแทน",
       "source": "ปภ. ปราจีนบุรี",
       "sourceUrl": "https://www.facebook.com/prd.prachinburi",
-      "timestamp": "2026-12-02T06:25:05.807Z"
+      "timestamp": "2026-12-03T08:03:36.382Z"
     }
   ],
   "fbTimeline": [
@@ -67,7 +67,7 @@
       "avatarBg": "bg-sky-500",
       "tag": "เรดาร์ฝน กทม.",
       "badgeClass": "border-sky-500/40 text-sky-300 bg-sky-950/40",
-      "timestamp": "2026-12-02T07:51:05.807Z",
+      "timestamp": "2026-12-03T09:29:36.382Z",
       "content": "☔️ เรดาร์ กทม. อัปเดตล่าสุด: กลุ่มฝนกำลังเคลื่อนตัวเข้าสู่พื้นที่ กทม. ชั้นใน (พญาไท, ดินแดง, จตุจักร) และฝั่งธนบุรี เตรียมตัวเปียกได้เลยครับ เลิกงานรีบกลับบ้านด่วน!",
       "hashtags": [
         "#วันนี้ฝนตกไหม",
@@ -84,7 +84,7 @@
       "avatarBg": "bg-red-600",
       "tag": "ด่วน! สถานการณ์น้ำ",
       "badgeClass": "border-red-500/40 text-red-300 bg-red-950/40",
-      "timestamp": "2026-12-02T07:46:05.807Z",
+      "timestamp": "2026-12-03T09:24:36.382Z",
       "content": "🔴 ด่วน! กรมชลประทานแจ้งเตือนมวลน้ำหลากก้อนใหญ่จากภาคเหนือตอนล่างกำลังเคลื่อนตัวเข้าสู่ลุ่มน้ำเจ้าพระยา ขอให้ประชาชนที่อาศัยอยู่ริมแม่น้ำ 7 จังหวัดภาคกลาง ยกของขึ้นที่สูงและติดตามประกาศอย่างใกล้ชิด",
       "hashtags": [
         "#สรยุทธสุทัศนะจินดา",
@@ -101,7 +101,7 @@
       "avatarBg": "bg-emerald-600",
       "tag": "จราจร & น้ำท่วมถนน กทม.",
       "badgeClass": "border-emerald-500/40 text-emerald-300 bg-emerald-950/40",
-      "timestamp": "2026-12-02T07:40:05.807Z",
+      "timestamp": "2026-12-03T09:18:36.382Z",
       "content": "🌧️ อัปเดตน้ำท่วมขังผิวจราจร: ถนนแจ้งวัฒนะ (ขาออก) หน้าห้างโลตัส มีน้ำท่วมขังสูง 15-20 ซม. เลนซ้ายรถเล็กเคลื่อนตัวช้า แนะนำใช้ ถ.ชัยพฤกษ์ หรือด่วนศรีรัชเป็นทางเลี่ยง",
       "hashtags": [
         "#FM91",
@@ -118,7 +118,7 @@
       "avatarBg": "bg-indigo-600",
       "tag": "ประกาศเตือนภัยอากาศ",
       "badgeClass": "border-indigo-500/40 text-indigo-300 bg-indigo-950/40",
-      "timestamp": "2026-12-02T07:30:05.807Z",
+      "timestamp": "2026-12-03T09:08:36.382Z",
       "content": "⛈️ พยากรณ์อากาศและเตือนภัย: ร่องมรสุมกำลังแรงพาดผ่านภาคเหนือตอนล่างและภาคกลาง ทำให้มีฝนตกหนักถึงหนักมาก ขอให้ประชาชนบริเวณดังกล่าวระวังอันตรายจากฝนตกสะสมที่อาจทำให้เกิดน้ำท่วมฉับพลัน",
       "hashtags": [
         "#กรมอุตุนิยมวิทยา",
@@ -135,7 +135,7 @@
       "avatarBg": "bg-purple-600",
       "tag": "แจ้งเตือน ปราจีนบุรี",
       "badgeClass": "border-purple-500/40 text-purple-300 bg-purple-950/40",
-      "timestamp": "2026-12-02T07:15:05.807Z",
+      "timestamp": "2026-12-03T08:53:36.382Z",
       "content": "⚠️ ประกาศแจ้งเตือน! ระดับน้ำแม่น้ำปราจีนบุรี บริเวณ อ.กบินทร์บุรี และ อ.ศรีมหาโพธิ มีแนวโน้มเพิ่มสูงขึ้นจากมวลน้ำป่า ขอให้ชาวชุมชนตลาดเก่ากบินทร์บุรีและพื้นที่ลุ่มต่ำเตรียมรับมือและเฝ้าระวังตลอด 24 ชั่วโมง",
       "hashtags": [
         "#ประชาสัมพันธ์ปราจีนบุรี",
@@ -151,7 +151,7 @@
       "avatarBg": "bg-blue-600",
       "tag": "การระบายน้ำเขื่อนเจ้าพระยา",
       "badgeClass": "border-blue-500/40 text-blue-300 bg-blue-950/40",
-      "timestamp": "2026-12-02T07:00:05.807Z",
+      "timestamp": "2026-12-03T08:38:36.382Z",
       "content": "🌊 ประกาศสถานการณ์น้ำเขื่อนเจ้าพระยา จ.ชัยนาท: น้ำเหนือหลากผ่านสถานี C.2 นครสวรรค์ 2,420 ลบ.ม./วินาที เขื่อนเจ้าพระยาคงการระบายท้ายเขื่อน 2,190 ลบ.ม./วินาที",
       "hashtags": [
         "#ชลประทานที่12",
@@ -168,7 +168,7 @@
       "avatarBg": "bg-amber-600",
       "tag": "จราจร & เรดาร์ฝน",
       "badgeClass": "border-amber-500/40 text-amber-300 bg-amber-950/40",
-      "timestamp": "2026-12-02T06:40:05.807Z",
+      "timestamp": "2026-12-03T08:18:36.382Z",
       "content": "⛈️ เรดาร์ตรวจพบกลุ่มฝนเคลื่อนตัวเข้าปกคลุมเขตจตุจักร ลาดพร้าว บางเขน ถนนศรีนครินทร์และพหลโยธินบางช่วงมีน้ำท่วมขังเสมอทางเท้า",
       "hashtags": [
         "#JS100",
@@ -179,17 +179,17 @@
   ],
   "news": [
     {
-      "id": "news-c7wex0z",
-      "province": "north",
-      "title": "เช็กเส้นทาง น้ำท่วมถนนสุโขทัย แยกขัตติยาณี ท่อประปาแตกทะลักผิวจราจร",
-      "date": "Wed, 02 Dec 2026 04:02:00 GMT",
-      "source": "bangkokbiznews",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEZFRUdWxPVkx0RF9SODF4MlkxcEJfWkFpNENHdlZlNEdsNDdSTXl0RjN6d0pSVnBpajhHZVJxbWRPSU45TUNmQ2hBbjdnSGNDSlhScS1JT2VVNmg0Q1NSWC1GMFZKZw?oc=5",
-      "level": "danger",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEZFRUdWxPVkx0RF9SODF4MlkxcEJfWkFpNENHdlZlNEdsNDdSTXl0RjN6d0pSVnBpajhH..."
+      "id": "news-93n079g",
+      "province": "bangkok",
+      "title": "สาบานได้ว่าฤดูหนาว! กทม.ฝนถล่ม น้ำท่วมถนน หมู่บ้านท่วมอีก ทำชาวบ้านผวา",
+      "date": "Mon, 30 Nov 2026 07:18:53 GMT",
+      "source": "ช่อง3",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5lcHU1SUlPVVh1OEM2WF8zX01TTE9jZTJQcDVfbG5hZE1DS21nYktwOFFzSFRaMVJERk1uYlpudDRxTENZZ3BnN2gxdHN1R1hCUVEwcjFiY3VuYlBKX0E?oc=5",
+      "level": "info",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE5lcHU1SUlPVVh1OEM2WF8zX01TTE9jZTJQcDVfbG5hZE1DS21nYktwOFFzSFRaMVJERk1u..."
     },
     {
-      "id": "news-96iolji",
+      "id": "news-su6q0vt",
       "province": "prachinburi",
       "title": "สาวฉะเชิงเทราสุดชิล! กักน้ำท่วมขังบ้านเกือบ 2 เดือน หวังเลี้ยงกุ้ง-ปลาจับขาย กลัวปล่อยน้ำแล้วลาภหาย",
       "date": "Wed, 18 Nov 2026 08:00:00 GMT",
@@ -199,7 +199,7 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFA3XzBpV2FrZWIyRmJVaXFYYXlQcktsVnFCallhS2doT0labEs0T3JjY3BxS0dMYXdWZWh0..."
     },
     {
-      "id": "news-7lgqbvo",
+      "id": "news-o7gacz0",
       "province": "bangkok",
       "title": "เช็กเส้นทาง 15 พ.ย. ปิดการจราจรรอบสนามหลวง ซ้อมริ้วขบวนพระบรมราชอิสริยยศ",
       "date": "Sat, 14 Nov 2026 08:00:00 GMT",
@@ -209,29 +209,39 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE9TWXc0RC1mcnBCc1dIY1o3MEs2eGlfa0p6OWg1YVk5cEs3UWc1eVp0WWZQTmx1LWJCcVJa..."
     },
     {
-      "id": "news-naihnuh",
-      "province": "prachinburi",
-      "title": "จี้ด! มวลน้ำดำไหลถึงบางแตน ฉะเชิงเทรา ชาวบ้านหวั่นซ้ำรอยน้ำท่วม กังวลเลี้ยงกุ้งไม่ได้",
-      "date": "Mon, 09 Nov 2026 15:07:18 GMT",
-      "source": "77 ข่าวเด็ด",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOM2phRWpYTHg3QmNkVzhEbjBBdnhGdlZtTHdKTURVeVM3d2VGdFZjbFZVc0NYeE51TDY2VU9KVEZLRmVYNTBLVUlZTm8xckw3UXFEakg4dHV1VEJxbEF2SGhhY25GN1pKa2JyQg?oc=5",
-      "level": "info",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFBOM2phRWpYTHg3QmNkVzhEbjBBdnhGdlZtTHdKTURVeVM3d2VGdFZjbFZVc0NYeE51TDY2..."
+      "id": "news-3vuyjrk",
+      "province": "bangkok",
+      "title": "เช็กวันเวลา ปิดการจราจรสะพานพระราม 3",
+      "date": "Thu, 12 Nov 2026 08:00:00 GMT",
+      "source": "thairath.co.th",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0yVFBzSXVVbUNXbWVJSEo5dE9HVTc5RVdrR2JyUlZFQ2tQVGthQXFkTENuRmJYNFlmYk11alZ2TnladVVaZUhESWFtamxpcVFDekZMYkpTUW12X0xsOW9OQzM4Zw?oc=5",
+      "level": "danger",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE0yVFBzSXVVbUNXbWVJSEo5dE9HVTc5RVdrR2JyUlZFQ2tQVGthQXFkTENuRmJYNFlmYk11..."
     },
     {
-      "id": "news-rxjuxxf",
-      "province": "prachinburi",
-      "title": "เปิดใช้สะพานข้ามคลอง 14 นครนายก งบ 19.95 ลบ. เชื่อมปทุมธานี-ฉะเชิงเทรา",
-      "date": "Wed, 04 Nov 2026 05:38:47 GMT",
-      "source": "bangkokbiznews",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HR1RTOV9ZSlZHbHZqcGVXSjVxSzY4T1ZRdTF6V0JCcVJRY1p5Rm0xa3RfanFVQ1BVUGlHTWQwdXBPbzhITDZhY3VhQWRIZGJSdDZlRC1uWWxvVXdUM3NTempwVmtEUQ?oc=5",
-      "level": "info",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HR1RTOV9ZSlZHbHZqcGVXSjVxSzY4T1ZRdTF6V0JCcVJRY1p5Rm0xa3RfanFVQ1BVUGlH..."
+      "id": "news-hli9ead",
+      "province": "bangkok",
+      "title": "บช.น. แจ้งปิดการจราจร 4 จุดรอบทำเนียบรัฐบาลรับมือม็อบ แนะประชาชนเลี่ยงเส้นทาง",
+      "date": "Sun, 08 Nov 2026 08:00:00 GMT",
+      "source": "thairath.co.th",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MV21HU3Y0dDR0cE00MUdkSVNpdjFZam8wcFdJSXVoMUV2cDZnYmw2dDd4OE43RHZvd1hCejV3OUNsSGE3bm8zU3FWU3B4dDFUNld2WG1ibHRkWmtPWWgwazM2VQ?oc=5",
+      "level": "danger",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MV21HU3Y0dDR0cE00MUdkSVNpdjFZam8wcFdJSXVoMUV2cDZnYmw2dDd4OE43RHZvd1hC..."
     },
     {
-      "id": "news-i0fdg2m",
+      "id": "news-ykbgrjx",
+      "province": "bangkok",
+      "title": "ขบวน \"กำนันมะโน\" มุ่งทำเนียบฯ",
+      "date": "Sat, 07 Nov 2026 08:00:00 GMT",
+      "source": "Thai PBS",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42M0gyNEFZZkZ3eWRHZnNHU3BlLWkzd3U2X0w0ZEpiVFlzekViMXlaU0hoaHpZd2dZU0U5amNjbVVMczN1dUFJNDRhVGJCZXRDY3FCcEZMZVI?oc=5",
+      "level": "danger",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE42M0gyNEFZZkZ3eWRHZnNHU3BlLWkzd3U2X0w0ZEpiVFlzekViMXlaU0hoaHpZd2dZU0U5..."
+    },
+    {
+      "id": "news-87bemvs",
       "province": "chonburi",
-      "title": "ฝนถล่มพัทยา น้ำท่วมขัง วันที่ 4 พฤศจิกายน 2026 เวลา 12:02 น. เพจเฟซบุ๊ก เทศกิจพัทยา แจ้งข่าว #ปิดการจราจร! แยกมุมอร่อย ถนนพัทยาสาย 3 ฝนตกหนัก น้ำท่วมสูง ขณะนี้ รถเล็ก และรถใหญ่ ไม่สามารถผ่านได้ มีน้ำท่วมขังบนผิวจราจร โดยมีเจ้าหน้าที่เทศกิจพัทยา ดูแล และอำนวยความส",
+      "title": "ฝนถล่มพัทยา น้ำท่วมขัง วันที่ 4 พฤศจิกายน 2026 เวลา 12:02 น. เพจเฟซบุ๊ก เทศกิจพัทยา แจ้งข่าว #ปิดการจราจร! แยกมุมอร่อย ถนนพัทยาสาย 3 ฝนตกหนัก น้ำท่วมสูง ขณะนี้ รถเล็ก และรถใหญ่ ไม่สามารถผ่านได้ มีน้ำท่วมขังบนผิวจราจร โดยมีเจ้าหน้าที่เทศกิจพัทยา ดูแล และอำนวยความสะดวกให้ประชาชนในพื้นที่ #ฝนตก #ฝนตกหนัก #พัทยา #ข่าวจราจรสวพFM91",
       "date": "Tue, 03 Nov 2026 08:00:00 GMT",
       "source": "Facebook",
       "link": "https://news.google.com/rss/articles/CBMi5wZBVV95cUxNYVZBUElMRzJPZ09CWnEtSlI1TXQ4MWtJVVFZbW13czVSTmJNVUpPNml1Z3AtMTJyTVhaYjVZVVBoUkhlUGljaEpTUkI5amhUQm1TUDc5SjR0cGxmWWhXWGRFTGxrVHI3eUg1VVpWZFdQN3Z5TmI3R3I1eGotSS1LVnU2ZmdHNEo4NGFmaWJGR3RCNTN1NURxYkgxam1CblNwR2ZkUG1pb3MwclNsOVB1N0pvTGg2S1VIUWxtUnJOaEpVbnRLT3Itci1qNGNtOGZYaVpNRUdmU3R2UXhZcDdIeGFIMFZ3QjhSTWViZ3NzNndOdGlHMDgxanFWdkRrVGNNNXo3bGstNm1nZkhETVJoTE81QkF1REFYUThYZnd5aEk3eENmcGI3ZWRhUUlvZ2IyLTVMeWw0c0VlZmI0V0hTVUx3c3oycjNjRXVPcUVRVGo5YVpiejJaamxRSjBLc0RXcDB3YkFjay0wMzVheU5ydXFndkdXUXlFZWV6dmtPY2g5YXlVZkFUM3F4Uk5EaEdqSzl6blJQNFBtenBWdzMtT1kwSF83UEhpRzB1R1p5V3J2Q0ZhbXVTS0pKcWFlNV96NjdvR1pRZlF6TFM2c3c3Tm94cE9EVmVPTjVvTFVnNnVJdlhzUVh6ckY3RVNUVmhyNTVWdHVOc1JCQmcxZDJGVFJ6NjBPUWdHY0hVMzBlcThvQmQ1cG90UEsxU3VfcDF5Vld6NWs0QmxHSmhYUmpMbjBPOExmX2dzRkVEX3duZjZUeEg0djNkcVhDeERuaGhDdDZpNXVaLUM4MTdKeWU3QTRxS3lzb2NWc3lMQUVwd2ZhMzRzYVlXblB2Qk5aUnFXSGNXS1ZBa3BieDlqUG85V1lnNkpvX1hmcEZQc1VpcXBPLTgtVzFlUlQxN1YyWFJ4R2ZKR1lsNXFHQkNBR2Vlb1pZSC1WTjhRMUtCZEdQR0ktM05WU1BSb2lkb0s1SjQxNzdIaEpsTDQ1UTR4NXNEMHlqcm5vWXhvTENwLTVqSjZ5c1BTZVhsV0YtcDZCN2NNcWhCcXVlNGdkc0ltMFlNbjg2RUNyMmgyWEt0OWx6dUNHbUFzakYtZEFlSXdLWGhfazZXNDlvekFTOXJsQ3ZTQ2ZNQ3pRdEFZWlc2cVV4QkZuUk5kRXpN?oc=5",
@@ -239,29 +249,19 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5wZBVV95cUxNYVZBUElMRzJPZ09CWnEtSlI1TXQ4MWtJVVFZbW13czVSTmJNVUpPNml1Z3AtMTJyTVha..."
     },
     {
-      "id": "news-3fpwmzc",
-      "province": "prachinburi",
-      "title": "ปราจีนบุรีจัดงาน \"ชวนกินปลา\" สวนทางชาวบ้านกังวลสารพิษจากน้ำท่วม",
-      "date": "Sun, 01 Nov 2026 07:00:00 GMT",
-      "source": "Thai PBS",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HeXdyS1NmeXE2ajJhS2R0NVNTZm5DRlBuQzgxT3R1TXY3anFqZGUwcXZGVGR1LW8wUG9zcmlSMEJiOXVzSjQ3N0kyTWFMaFhkbm90YllrZ1Y?oc=5",
-      "level": "info",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HeXdyS1NmeXE2ajJhS2R0NVNTZm5DRlBuQzgxT3R1TXY3anFqZGUwcXZGVGR1LW8wUG9z..."
+      "id": "news-csfx2lq",
+      "province": "bangkok",
+      "title": "31 ต.ค. 69 เวลา 17.20 น. บรรยากาศ งานเจดีย์ปากน้ำ \"วันแรก\" ปิดการจราจรเข้าตลาดปากน้ำ ประชาชนทยอยเที่ยวงานอย่างต่อเนื่อง งานนมัสการองค์พระสมุทรเจดีย์ และงานกาชาดจังหวัดสมุทรปราการ ระหว่างวันที่ 31 ต.ค. -11 พ.ย. 69 (รวม 12 วัน 12 คืน) #งานเจดีย์ปากน้ำ #สมุทราปราการ",
+      "date": "Sat, 31 Oct 2026 07:00:00 GMT",
+      "source": "Facebook",
+      "link": "https://news.google.com/rss/articles/CBMi_gZBVV95cUxQajBNYUp5UnRtVC1MMWgwcnBpOWxYdUtZQVZ1MWpOT3lKaGFnRS1LSGNRRGxuNWN4OWtlc1pZd1hNSzJPNlhvYlNicndNY2ZINU9EMlV1U0tBQWFWYV91eUFrbktnemZjVlJUcUxydS1IcDVGdWdWWkQ1ck5QLUtrMHVlNWhiWTJvVGUzUkRjSGhmMXhTYnV2bEJvME5ibnpGSEdPYzJQN2RjdTNFR2ZTTFVqZE8xeFpWZ05DNHhaMUdQY3RIUTdDWnZIQ2IwdDF4ZzVIamIxQlF4ZFdTSDB0N21qTWVJMElIU2FPbVNhakhTZG9SdXNYNjAtTnlzdWlSQVF6aGlNVFJvLVpzZFVUOERfTWIyNFc2MlN4c1lQNUkwdW1QSmJ1N1dBUFRnWHFEblRfNVVSd0R4MnZYR2VhZVNGcVpRV0NyYmJQNjVzaXNpVUhDazhzZkE2Q0ZMdTdkY0MyTlNUTzJZLXVZZnpXUzREemVZSGVUTlB6di1EMGtsMzd1RzJ4Ti1OalItekRfblU0MXI0ejZsQ1FYWlNhUTZOcnRpUENPQ2hIYkFxNzhhR3VGNnU4ZVB0V2Iwck5Ham9SU0J1c3RoZFhZWEZNUzFaQkRTQ2czNFBsNElOa3F4NVg5dUVTZGZNcDBGTXVhXzNuRVl1TDA0bkFEVExHdV95Q2NqLTIxbUcyWFBzWHB5ZVJEQU1oU29uT0UxX0pxRzIyM1pfaFNsZXVCSktacFRBY0tIdFYwdkFieFpabkFlUjExNy1maG9zenlILWlmeWdsR0hPZVpzZG1Bb2tDcjUxVmgwOFMxbTJMcGdVUTNMUko4MmQ2RU82Wnk5a3dZVXlMemdTREtTTVVHRFBOcjQzWDRpbnlsSFhLbVRndGlveWNDT3RHei1KcUZsZWNEY0dxcl9tcGpkd2g1cEZmOUl4Q2IzV3pqNzF5T09tVWowb2xpenp4WE02Y1p5ejJwUW56SUx0VzBVQzdxUjZyOXU1S2JKSmh0NWs0NVlzR29uMm5MdURqTG15VFZSbWpySGJHR0VHWDRIc3hOYkRQc282MzVRak9LQTM4b1pnR0x6WG9VeWxIRHJhYzM4bE9LdWxGQ2swUWJQSGhXNldBcHpxZDNUdDRzWGhjY19ZQmt2cUV3enFfRkNNV0Qta3FrandoU2syMWNZV2s5T3c?oc=5",
+      "level": "danger",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi_gZBVV95cUxQajBNYUp5UnRtVC1MMWgwcnBpOWxYdUtZQVZ1MWpOT3lKaGFnRS1LSGNRRGxuNWN4OWtl..."
     },
     {
-      "id": "news-eri1dok",
-      "province": "prachinburi",
-      "title": "ซ่อมเสร็จแล้ว! สะพานข้ามคลองรังสิตประยูรศักดิ์ (คลอง 14) ทช.เปิดสัญจร เพิ่มทางเลี่ยงเชื่อม”ปทุมธานี -ฉะเชิงเทรา”",
-      "date": "Fri, 30 Oct 2026 07:00:00 GMT",
-      "source": "ผู้จัดการออนไลน์",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OS2p6Sl9VZ3daT05abU11b2dtVHFEUUg0S0JtVWNleHZpMEhNZlNvd3dBQm9iSjZFeF9HTzF0T2ZsY2RnVTZ6bnVQck9oeEtlQ2tTWHp6blNZTFotaWdhUw?oc=5",
-      "level": "info",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OS2p6Sl9VZ3daT05abU11b2dtVHFEUUg0S0JtVWNleHZpMEhNZlNvd3dBQm9iSjZFeF9H..."
-    },
-    {
-      "id": "news-ar0dbcu",
+      "id": "news-7m92s77",
       "province": "chonburi",
-      "title": "เพจ เรารักพัทยา รายงานสถานการณ์ ฝนกระหน่ำน้ำทะลักท่วมทั่วเมืองพัทยา เมื่อวันที่ 29 ตุลาคม 2569 ผู้สื่อข่าวรายงาน สภาพอากาศในพื้นที่เมืองพัทยา อำเภอบางละมุง จังหวัดชลบุรี ว่าเกิดฝนตกลงมาอย่างหนัก ส่งผลให้มีมวลน้ำทะลักขึ้นท่วม ถนนหลายสาย โดยเฉพาะจุดที่มีน้ำท่วมเป็นประจำ",
+      "title": "เพจ เรารักพัทยา รายงานสถานการณ์ ฝนกระหน่ำน้ำทะลักท่วมทั่วเมืองพัทยา เมื่อวันที่ 29 ตุลาคม 2569 ผู้สื่อข่าวรายงาน สภาพอากาศในพื้นที่เมืองพัทยา อำเภอบางละมุง จังหวัดชลบุรี ว่าเกิดฝนตกลงมาอย่างหนัก ส่งผลให้มีมวลน้ำทะลักขึ้นท่วม ถนนหลายสาย โดยเฉพาะจุดที่มีน้ำท่วมเป็นประจำ เช่นถนนสุขุมวิทช่วงพัทยาใต้ ถนนพัทยาสายสาม แยกเพนียดช้าง ถนนเส้นเลียบทางรถไฟ มีปริมาณน้ำ ท่วมขังสูงตั้งแต่ 20 เซนติเมตรไปจนถึง 80 เซนติเมตร หลังจากฝนกระหน่ำลงมาเพียงไม่ถึง 1 ชั่วโมง ทำให้การจราจรบนถนนเส้นดังกล่าวเป็นอัมพาต ไม่สามารถสัญจรผ่านไปได้ โดยทางเจ้าหน้าที่เมืองพัทยา ได้นำกำลังเจ้าหน้าที่ปิดกั้นถนนเส้นต่างๆที่มีมวลน้ำทะลักขึ้นสูง เพื่อป้องกันการเกิดอันตราย เนื่องจากรถเล็กรถจักรยานยนต์ ไม่สามารถสัญจรผ่านไปมาได้ ซึ่งถนนบางเส้นไม่สามารถผ่านไปได้เลย กระทั่งฝนเริ่มหยุดตก มวลน้ำที่รอการระบายจึงค่อยๆ ลดระดับลง เจ้าหน้าที่เมืองพัทยาเดินเท้า เก็บขยะที่ถูกน้ำซัดไปตามถนน ใช้เวลาไม่นานการจราจรจึงกลับเข้าสู่สภาวะปกติ ภาพ/ข่าว ทิวากร กฤษมณี ผู้สื่อข่าวภูมิภาคประจำเมืองพัทยา จ.ชลบุรี #ฝนตกหนัก #พัทยา #ชลบุรี",
       "date": "Thu, 29 Oct 2026 07:00:00 GMT",
       "source": "Facebook",
       "link": "https://news.google.com/rss/articles/CBMihwhBVV95cUxOLTVnZWZVakR3N25HTElnVDRRWDdkQURpd3VvT2tqMW1lTEZnaFY4NEQ2MDVkSzNWdkxFbUxkNEdfU1NYOWN2SG5OLVRoVzc3MmtVazlPellaNUZoaDF1RHRnTHZQMUFPWjB5cmxwMElkN1EtRGh4Q1NmZUstR2hBbFYtTVB3eEwxaUtyYTJwZnRYNkJwR29RYXV1QjJOeEVqc29EWUZORTVHTS0za2F2T1kzN3hxeDBWeVFiRkxUSGs5QlVDNFZuNVFhdktfMEZyU2J2QlVDLXhCWnBnazI3Mzd0ZzdEb3BvN3ZzTzY5ZzZyS0VaZWtVS0ctRVVDVjRnV2ZBeUF2UzJ4NzRxX29iM1dkUFFjWXYtSlF2VGtSUGMtblMtX3hDQjNhMk5iTFlyVUNnZzRJTVZDTFlKanVJR1M3a1ZybWFlWHdrQVN4LXFya3Vzek10TXZTV1RUTHE4RzVSN3o2dXpQV2FpMEJlZ01ROTdFbkFHcXhWd2ZzZzN5UEswRkFMNC13elRXTGRfVHJhYnM3R2laWXFtbVNsSkplOVo1cWN5QVJZRHlYQkpEdTJIM2d6NUF3aENMTGRJY3NzeDhwMV9XNWtwd0xsZ3hXbHdmLXM0aEtNSmJYbFFIWkktQkYwbkUzbU02WWE3Z3ZqRnVrWUt3cWlBNjlwUEVaMFFYTEVwSjczZzA3UTBnR1hIM0ZMQURsUENrTGpzNEYyMGU5S19rU0Zta01DRFhPbVdPNEs5RV9nNHpqS1QwNFBNbGpXc0wwTmo3STFFWFI2R2d2RTN2eGdfTWNPYVpsRTE5XzdjQ3VJT1Zac1NRcWVGMWFza2RZakFvcW1YX2lvNVk3aThCbHhiZFVnNEx1X2Q5S2htdFRxS1l3VTZPU1Zob1VqZkhabDdVM0ZqOURTWUZMckJQUmltRnJSc2tUejlkaTVhdWQ4VU93R0FlT3dZanViMWFjbnVFYk5McE8wU3VUQ2xyeUxsMHlYOGVuYWllWGhRU0hKTkFjT3M4Qjk3eExJVmhuVDR2QVptQlhXVGlPM2NTMDVocThvTk5CTTBRMllkRmtONThFTXNVS3RIdjZaeExWMTNFa0MwTlBXekdMajdSaDhFbW5OOFE3dlYwb3RtY0ZBOFV6LWJ1M1R6MURXVXZtWFRWR3I4S0VrMlBKNDFlbzRQNldjQVB6ekVvVGN5LWxxS2pXTzBmR1pxZ1NtWDRjdk03ejZac28wN2piMGNOc0MyTHFQWTJkcmVQM3RXN0pzRE8zdF9RbTRnb0pHdTM0dnhUWFRpWDJoRGVYQ0w4b3NHdnRocEpCWWppeVhXZEJfZmhQQTZ2R19VbHFWaXFwajNFTUtjQVZJQTFKdw?oc=5",
@@ -269,7 +269,7 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwhBVV95cUxOLTVnZWZVakR3N25HTElnVDRRWDdkQURpd3VvT2tqMW1lTEZnaFY4NEQ2MDVkSzNWdkxF..."
     },
     {
-      "id": "news-f60812a",
+      "id": "news-6pkk9la",
       "province": "chonburi",
       "title": "พัทยาฝนกระหน่ำไม่ถึงชั่วโมง ทำน้ำท่วมขังถนนสุขุมวิท-รถติดระนาว",
       "date": "Thu, 29 Oct 2026 07:00:00 GMT",
@@ -279,7 +279,7 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvdXJVd19RbEpNWVVjd2tQYXplRTZ4NF9WY21BMEdGQmdvb3NzdHh2S1NzTnp6dXVnY2Jr..."
     },
     {
-      "id": "news-hyss6wr",
+      "id": "news-gzgopp0",
       "province": "chonburi",
       "title": "เช้านี้ 24 ต.ค.69 แยกผู้ใหญ่ฮ้อ ถนน 344 ชลบุรี-แกลง กม.36 ทั้ง 2 ฝั่ง น้ำท่วมขังหลังฝนตกหนัก #น้ำท่วม #ถนน344 #ข่าวจราจรสวพFM91 เครดิต อลงกรณ์ พยัคฆ์บูรพา",
       "date": "Fri, 23 Oct 2026 07:00:00 GMT",
@@ -289,17 +289,17 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAZBVV95cUxOS1VhS2t5TTNSQ2NTRDNENEZpbDVxZFVaUndEcnJ6NGtkSlFpWjNuNVBoSnRaeHZJNGs0..."
     },
     {
-      "id": "news-at3k6hf",
+      "id": "news-gn1bhdk",
       "province": "prachinburi",
-      "title": "กรมทางหลวง อัปเดตน้ำท่วมทางหลวง ทั่วประเทศ 10 แห่ง ผ่านไม่ได้ 2 จุด | The Bangkok Insight",
-      "date": "Thu, 22 Oct 2026 07:00:00 GMT",
-      "source": "LINE TODAY",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vdkZfYjRFSldxem5TUDZtMURMYmpSaWEyZFhseWFkQy01SDRmOUpmZWVldVJvM3Vod3hYVWJUdm5DRDVzQXU2SnZ6LVNXRkN3NW1sVVRn?oc=5",
+      "title": "เปิดผลคัดกรองสุขภาพประชาชน 250 ราย สัมผัสน้ำท่วมปนเปื้อนสารปิโตรเคมี จ.ปราจีนบุรี",
+      "date": "Mon, 19 Oct 2026 07:00:00 GMT",
+      "source": "Hfocus.org",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBxN3YzbmVjT0IzRFk3M0k0bzNMUkVMdHJhM3FJY0VQYUVjX2tVY3ZiaWh0Unh4WndCTUw4X2x6QjZ2ektBbnlhVi1PdnppTEtCbHRwbFQxUQ?oc=5",
       "level": "info",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vdkZfYjRFSldxem5TUDZtMURMYmpSaWEyZFhseWFkQy01SDRmOUpmZWVldVJvM3Vod3hY..."
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTFBxN3YzbmVjT0IzRFk3M0k0bzNMUkVMdHJhM3FJY0VQYUVjX2tVY3ZiaWh0Unh4WndCTUw4..."
     },
     {
-      "id": "news-lztn020",
+      "id": "news-s2uv6s7",
       "province": "chonburi",
       "title": "น้ำท่วมขัง! ถนนเทพรัตน กม.29 มุ่งหน้าชลบุรี | สวพ.FM91",
       "date": "Mon, 19 Oct 2026 07:00:00 GMT",
@@ -309,37 +309,7 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE92SFJLclNGWDdwY3pKTjYxOEJRRTF2Y3puMUdoMkY5VDVrMVZPNi02ZzhrcDVRbUpxS3Vp..."
     },
     {
-      "id": "news-5tahzgs",
-      "province": "chaopraya",
-      "title": "เช้านี้ 16 ต.ค.69 งานจราจร สภ.องครักษ์ รายงานสถานการณ์ น้ำท่วมเส้นทางถนน นย.3001องครักษ์-บางน้ำเปรี้ยว กม.ที่17 บริเวณสะพานชวดงูเห่า -ขายปลาสลิด มีน้ำท่วมขังไหลเชี่ยวเเรง รถจักรยานยนต์ รถยนต์เก๋งขนาดเล็ก รถกระบะโหลดเตี้ย ไม่ควรผ่าน โปรดหลีกเลี่ยงเส้นทาง #ถนนองครักษ์บางน้ำเปรี้ยว #น้ำท่วม #นย3001 #ข่าวจราจรสวพFM91",
-      "date": "Thu, 15 Oct 2026 07:00:00 GMT",
-      "source": "Facebook",
-      "link": "https://news.google.com/rss/articles/CBMikwdBVV95cUxPVlhqellfYi1tdnEza1VNendNRWpFazRWbDdWcEdySFJsZ2hUUEhyM21ULUhrbDR1TmRBNzVjNzNoQlpIaHlUQXlCbkxfdUNPUHl6NURwM0xFMktrc2duazRwak5UVkc2UWl0aV8zYXpFLXZ1UEU4LVJrQTdfV1BrRzRzSV9rUWJ6X3VqWHNSSXZ2V1doMkdfVC0xWjhJOGZ5UlBYS1MtRDU4SVU4T3E4V2NrUGV2cUMxWXlzOEVZZTNvUjZQRm5ZclNPY3ZiVWFjOFpQcmhZR3I3azFRb2x1WUhWQ2xZQURhdE1UV09YY3ZrY2JfNkRJeUVqVU1mWFdaUEJGRV9ENDkweFBfbWRYbmNBZTVJUG1FdTFURDdUa2pGU0h6QWwzdzFrLWl0dEd3NTVxR29lV1Y5QzBndTVsUkF4US1GTmhGZU9XYlpBVE1xOG9tT0FLTjRDaVlhNGZHSVJMUXE2Sm9Fbi1sX19QR2NxSGt6dWRlRzBILWE2cTVPaTlyTFIyYmdmNjN0RnpCQzBTd2xXcTNMQXFFY3RFSDVValBkTE03ZlJZbGdtS3VSSFZqTWFNMWdqQllxbU52NGt0dTVpenhDaE5sVFJKMDZpUDZHeC1FTGpvS3BqWV9jaU16d0lETGNvZlJiRWN5Y0k3UWpaQzA3bWdGYUR4UXp4aDJrWUR4Y1hYTmlkekVBWmxtOFFYYlhKY3I2TE0yTmZWMS1Bcm5ZRzRKNkRsT0JkalpETjBWSjVWNHVzZnAzN29wX0wtbHhCWjN1WDNJOWR0LWM5bXByWDF6Nkc0bktVZV8wUkFfNmNJRS1MVmRPWElEaXFhQ1YydEpJUzI1TGVsck44Qk5ya2ZHTHkxT21MLVc1aXZUZ2stRW40LWtwOWRsWW41NGd1WFlOWW9DeFRvYTA0ZDB3T05GRldxQVpqamlyLThxUzZ1bTJsS1IyVE5qdTR6TUxodzcxcFpTV3VFOHVodl9yS1RvYWg4OHd6Q0p3dDUxaG5YOEh2ak1uMnNWaURFd0RiUURmeGhLLVlXd1AzdjAzS0JoY0FQZm4xZ3pmVUt4VWxxWU9RbERPcU5NT3BtbTdjNzYtTlJVU3ZvT1NCN2VaeldiWlE4Q2pJeXk3TUNhdEdVRzQtbzhRMDYtaVBQMjBDcXRzaGV2Nk5zWG8xbmpZVVJVVU95RklHS1NDQlg3Vk0wYUhjQUhBX0k?oc=5",
-      "level": "warning",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwdBVV95cUxPVlhqellfYi1tdnEza1VNendNRWpFazRWbDdWcEdySFJsZ2hUUEhyM21ULUhrbDR1TmRB..."
-    },
-    {
-      "id": "news-ppoqr5b",
-      "province": "prachinburi",
-      "title": "สะเทือนใจ! เปิดจำนวนผู้เสียชีวิตล่าสุด เหตุน้ำท่วมปราจีนบุรี | มุมข่าว",
-      "date": "Thu, 15 Oct 2026 07:00:00 GMT",
-      "source": "LINE TODAY",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwUkxIYkM1eURzZlVUNVZ2WnZORmZXOUZOcW1pemVVTG9PMUFvbXFNZmpJUF9KV0tXOXpONVVvRHViSFF4QlNwZ05yQ1pxWEt4ejg5SVpR?oc=5",
-      "level": "info",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwUkxIYkM1eURzZlVUNVZ2WnZORmZXOUZOcW1pemVVTG9PMUFvbXFNZmpJUF9KV0tXOXpO..."
-    },
-    {
-      "id": "news-ob8pg8f",
-      "province": "chaopraya",
-      "title": "เปิดเส้นทางเลี่ยงหนีน้ำขึ้นเหนือ-อีสาน",
-      "date": "Wed, 14 Oct 2026 07:00:00 GMT",
-      "source": "kapook.com",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9kTVJXLVlhbjY1cVA3eklsd2FLZXVUMGRQV1JSUFRqZ1JwTFhBM3p1V2RSR2t6WkxTOFUwQm9GUTAtYllIUkV2TDdFRnJpZw?oc=5",
-      "level": "info",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE9kTVJXLVlhbjY1cVA3eklsd2FLZXVUMGRQV1JSUFRqZ1JwTFhBM3p1V2RSR2t6WkxTOFUw..."
-    },
-    {
-      "id": "news-vnhu4zx",
+      "id": "news-w1td54l",
       "province": "prachinburi",
       "title": "น้ำท่วมทางหลวง 11 จังหวัด สั่งปิด 6 เส้นทางวิกฤตใน 3 จังหวัดใหญ่",
       "date": "Wed, 14 Oct 2026 07:00:00 GMT",
@@ -349,7 +319,7 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HaGFzRkdIOUpPTHItY1FlMzcyejRZRWlIMGJzQnM4ZjFWdHhlaVUtVGFUVjZIdmUtWTJV..."
     },
     {
-      "id": "news-8r9tunu",
+      "id": "news-jotlib5",
       "province": "prachinburi",
       "title": "เช็กเส้นทางเลี่ยง 8 จุดน้ำท่วมตัดขาด 13 จังหวัดกระทบหนัก",
       "date": "Mon, 12 Oct 2026 07:00:00 GMT",
@@ -359,17 +329,7 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTFByWWs3U2g0VWtDX3lFdkFBYUMwTExMUC13VW5nRHFHRzYxc2JDN3hEZ2RlYlR0RWNWUmFp..."
     },
     {
-      "id": "news-6w1hwff",
-      "province": "prachinburi",
-      "title": "น้ำท่วม บางน้ำเปรี้ยว ยังวิกฤต วัดบัวลิ้ม ถูก 3 แม่น้ำล้อมรอบ พระสงฆ์3รูปติดเกาะ ขาดแคลนน้ำดื่ม อาหาร",
-      "date": "Mon, 12 Oct 2026 07:00:00 GMT",
-      "source": "ข่าวสด",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE94VnZoY3FSVi05NG13TzA5TW1UWHNmVGVsR2lhQ1Qwam95ZmFkR1VaZnVPdXdpLVNjdXhHbVUydkpKb1lEM18tblNHZVNraGxsdF9QbHdQdUFWWGdReUk0Q2VRR2RWUQ?oc=5",
-      "level": "danger",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE94VnZoY3FSVi05NG13TzA5TW1UWHNmVGVsR2lhQ1Qwam95ZmFkR1VaZnVPdXdpLVNjdXhH..."
-    },
-    {
-      "id": "news-r28col2",
+      "id": "news-qd4nfuv",
       "province": "bangkok",
       "title": "ตร.ยันช่วงจัดประชุม IMF–World Bank ไม่ปิดการจราจร แต่เตรียมพร้อมแผนฉุกเฉิน",
       "date": "Sun, 11 Oct 2026 07:00:00 GMT",
@@ -379,7 +339,37 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Zb0dDVWxhMG9GN2Ziakc1d2NlY0tPQU9ITzJTUHdTeG9vS2tIU1E4VjdCTGQySWJNQzNE..."
     },
     {
-      "id": "news-s51d7wz",
+      "id": "news-fi014gl",
+      "province": "bangkok",
+      "title": "ตำรวจยืนยันไม่มีการปิดการจราจร ตลอดห้วงการประชุม IMF–World Bank",
+      "date": "Sun, 11 Oct 2026 07:00:00 GMT",
+      "source": "js100.com",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzNGlCMThtcFFOaFVxaDlCa2tzTWtUbTdoVlZ2ckszWkIzbFlnZ1plVWNRbzh5Ul9YSzZwNkZrNDhqYjZsUTM5WXlVRlptM1N1WVVESHUzZUJQUQ?oc=5",
+      "level": "danger",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzNGlCMThtcFFOaFVxaDlCa2tzTWtUbTdoVlZ2ckszWkIzbFlnZ1plVWNRbzh5Ul9YSzZw..."
+    },
+    {
+      "id": "news-g1549x0",
+      "province": "bangkok",
+      "title": "ตร. แจงชัดไม่มีปิดการจราจร ช่วงประชุม IMF-World Bank พร้อมแนะเส้นทางควรเลี่ยง",
+      "date": "Sun, 11 Oct 2026 07:00:00 GMT",
+      "source": "thairath.co.th",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE56aHQ3dG83TUFXNFFzMUdZWkotQXI2SUhrRk5ROGN4WXc4b0JxZzFFeDNhWndsdktkaVRmbEVLaXBOY2drdktvenNkUi1GaDVvcFduYXp2eVp4bFYxUURmVHRjbw?oc=5",
+      "level": "danger",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE56aHQ3dG83TUFXNFFzMUdZWkotQXI2SUhrRk5ROGN4WXc4b0JxZzFFeDNhWndsdktkaVRm..."
+    },
+    {
+      "id": "news-873on0j",
+      "province": "bangkok",
+      "title": "อัปเดต น้ำท่วมถนนฉลองกรุง ลาดกระบัง กทม. ติดเครื่องสูบน้ำเพิ่ม เร่งคืนผิวจราจร",
+      "date": "Sat, 10 Oct 2026 07:00:00 GMT",
+      "source": "bangkokbiznews",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE85cHdicEVodU9rUHdPcGxXZVB3NkR4VU9MX1VCOXVlTHpQREdLVzc1Zmt6Mk45RllIY2lwSGpSNzdlNEpJRFQ1YW9LaTJ4bU1qYUlMbEc5VHo3NWJXUjZhU3NPTnFfZw?oc=5",
+      "level": "info",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE85cHdicEVodU9rUHdPcGxXZVB3NkR4VU9MX1VCOXVlTHpQREdLVzc1Zmt6Mk45RllIY2lw..."
+    },
+    {
+      "id": "news-aivu26a",
       "province": "prachinburi",
       "title": "เช็กเส้นทางน้ำท่วม!! กรมทางหลวงชนบท เผยถนนในโครงข่ายที่ได้รับผลกระทบในจังหวัดปราจีนบุรี ผ่านไม่ได้ 12 สายทาง พร้อมเข้าซ่อมแซมถนนอย่างเร่งด่วนในบางจังหวัดที่น้ำลดลงแล้ว | สวพ.FM91",
       "date": "Sat, 10 Oct 2026 07:00:00 GMT",
@@ -389,7 +379,7 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE11WU5pYmFqNFlxNF9CREZrajRfN1Y1ejJjTEx5ZGdWdTZ3M09wNk4taDRCelpyTlVJTHRS..."
     },
     {
-      "id": "news-9tim95u",
+      "id": "news-rzxno33",
       "province": "prachinburi",
       "title": "อัปเดตเส้นทางน้ำท่วมถนนฉะเชิงเทรา 10 สาย รถเล็กผ่านไม่ได้",
       "date": "Sat, 10 Oct 2026 07:00:00 GMT",
@@ -399,37 +389,27 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TTGdxdkNrR0s1UDYwb2hPSFJWNXU4M3RSNTkxOEpySDhQWnZVUVA3amNsWFladVJZQ01D..."
     },
     {
-      "id": "news-b3kf7lw",
-      "province": "prachinburi",
-      "title": "วิกฤตน้ำเอ่อล้น! น้ำท่วมสูง ถนนหน้าตลาดบางคล้า จ.ฉะเชิงเทรา | The Bangkok Insight",
-      "date": "Sat, 10 Oct 2026 07:00:00 GMT",
-      "source": "LINE TODAY",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OR2ZGYWxPMGVMTExQZWRrNG5OYk10emVtX3lONTNOMzFFQ0RrVFdQWERITDV6TnFlUlhhMlJObzJ5MTRTNlhBTmE1bnNnWTJsTkVGNWhR?oc=5",
-      "level": "danger",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OR2ZGYWxPMGVMTExQZWRrNG5OYk10emVtX3lONTNOMzFFQ0RrVFdQWERITDV6TnFlUlhh..."
-    },
-    {
-      "id": "news-qlhakk5",
-      "province": "prachinburi",
-      "title": "ปราจีนฯ ยังหนัก เส้นทาง ทช.12 สายทาง ยังสัญจรผ่านได้ น้ำสูง 70-100 ซม. เตรียมซ่อมทันทีหลังน้ำลด",
-      "date": "Sat, 10 Oct 2026 07:00:00 GMT",
-      "source": "ผู้จัดการออนไลน์",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5NcmNXNGk1cjEzWWRxMU5JSHEzWXIzdjhoSUVKSVRIQWhFTUNaOXlXc0t6X3ljRzhoS1pnbE9pZnlaZ19sZ2xlU0dtQnU4V0xUdUZFeHNsaERGT2VfYW5mWA?oc=5",
+      "id": "news-2ewkhiy",
+      "province": "bangkok",
+      "title": "น้ำท่วมกรุงเทพฯ 9 ต.ค. 69 เช็ก 7 ถนนมีน้ำขัง เส้นไหนผ่านได้",
+      "date": "Fri, 09 Oct 2026 07:00:00 GMT",
+      "source": "TNN Thailand",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE16ZHFjYnpIclczbm1PZUpmQVZwM0FKZnhGN0dtRHVHcXFhV09VWk9GOHVpNnhtbXZ3QVRqSlNHUmYtYlVyZWp5TzhnX1dzMGpwa2MtQw?oc=5",
       "level": "info",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE5NcmNXNGk1cjEzWWRxMU5JSHEzWXIzdjhoSUVKSVRIQWhFTUNaOXlXc0t6X3ljRzhoS1pn..."
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE16ZHFjYnpIclczbm1PZUpmQVZwM0FKZnhGN0dtRHVHcXFhV09VWk9GOHVpNnhtbXZ3QVRq..."
     },
     {
-      "id": "news-78mig38",
+      "id": "news-ib5xw8g",
       "province": "prachinburi",
-      "title": "เช็กด่วน! อัปเดตเส้นทางสัญจร–ทางเลี่ยงน้ำท่วมปราจีนบุรี ทล.304 และ ทล.33 หลายจุดเปิดวิ่งได้ เตือน ‘บ้านสร้าง’ น้ำสูงเกินเมตร ห้ามรถเล็กเข้าเด็ดขาด . แขวงทางหลวงปราจีนบุรี อัปเดตเส้นทางคมนาคมประจำวันที่ 9 ตุลาคม 2569 โดยสายทางที่กลับมาเปิดสัญจรได้แล้ว ได้แก่ ทล.319 แยกโตโยต้า (น้ำลดเหลือ 30 ซม. รถเล็กผ่านได้ช้าๆ), ทล.3452 ประจันตคาม, ทล.33 แยกห้วยขื่อ–ประจันตคาม, ทล.33 ตัดใหม่, พื้นที่ อ.ศรีมหาโพธิ (แนะนำวิ่ง ถ.2033 เลี่ยงเมือง เชื่อม ทล.319) รวมถึงเส้นทางขึ้นเขาใหญ่ (ทล.3077) และรังสิต–นครนายก (ทล.305) สัญจรได้ตามปกติ . ขณะที่เส้นทางผ่านได้จำกัดเฉพาะรถสูง มีน้ำท่วมขัง 20–40 ซม. ได้แก่ ทล.3078 ประจันตคาม–ระเบาะไผ่, ทล.3079 หน้า รพ.เจ้าพระยาอภัยภูเบศร และ ทล.319 เชิงสะพานฝั่งไฟฟ้า ส่วนจุดปิดตายห้ามผ่านเด็ดขาด ได้แก่ ทล.3079 ช่วงวัดสง่างาม–วัดกระแจะ (ถนนทรุด-เสาไฟล้ม), ทล.304 กม.77 ฉะเชิงเทรา–เสม็ดเหนือ และ ถ.หน้าเมือง ตลาดชายน้ำ (น้ำท่วมสูง 50 ซม.) ด้าน ทล.304 สะพานนางเลง กบินทร์บุรี คอสะพานทรุด ต้องเบี่ยงใช้เลนสวนฝั่งขาออก . สำหรับพื้นที่ อ.บ้านสร้าง ยังวิกฤต “ห้ามรถเล็กเข้าเด็ดขาด”",
+      "title": "เช็กด่วน! อัปเดตเส้นทางสัญจร–ทางเลี่ยงน้ำท่วมปราจีนบุรี ทล.304 และ ทล.33 หลายจุดเปิดวิ่งได้ เตือน ‘บ้านสร้าง’ น้ำสูงเกินเมตร ห้ามรถเล็กเข้าเด็ดขาด . แขวงทางหลวงปราจีนบุรี อัปเดตเส้นทางคมนาคมประจำวันที่ 9 ตุลาคม 2569 โดยสายทางที่กลับมาเปิดสัญจรได้แล้ว ได้แก่ ทล.319 แยกโ",
       "date": "Fri, 09 Oct 2026 07:00:00 GMT",
       "source": "Facebook",
       "link": "https://news.google.com/rss/articles/CBMixgdBVV95cUxQdmRqZ05SajFxMjVhdnkwWlhpRVFDazNjOTkxalVtUFpXSmU2LWxQTzY1WkhxaWlKcS1pRlNCbFZMSW9FUzJBLWFOOUpQR0hlREhTNVh6M0FjRDNwaTJ4RUtHQVoySWNYZXo4SkJENzlsbDUzNlJGSkJDZkc1VkhXSFBjREtKSms3VXRnUFFtLUd3Qm93MUJ5R2N0UXpWOG9YWDJicnUzWWVWTzBWVDRBdGFYRFMtMmYwXzFORGxoVHFNYWVXZkhGY3FqV3RfU01sdmJYWHhLZ2NzY2xadmx3TmJXM2p0VzctNGJ6RjkyX1ZjY2ZLM1ZVbWNqYnBvcE5tVVlHS0hnRjJqMzNWYjNvWGRnLUNpdTBGY3R4bTRBelk3QUEwRkZBWXFmZ0s4LWdKVWpwQXpTT09RN3BHUThuVjlEY2JXWXZHU1JMaTFOUy1kMGxwRl9hRG03Q1h0RHp2MmZkd0xOQVRPU0EwVHJsYUhDRWd1QjgtdjRwSUJuRVRRU3ZzTVBIem1vUXVoV2FzbmZIVnZNbkJHRmpRa1p0UktQN3lXdlJCWU50NHd2Y1ZNR1RLUGQwNDVsVlc5MnhYMXh6cWZGOGRkc1AtQXQ0TnZURjJ0cTRySVlONzU4MzhDZmlUdGpOMTBkMXZKX2RtQU9zdi1LWUpWZlJUamd0RjI0RHlRbjFhSFVYb2MzWTdqU3NXV051N3ktX1JZWXBuS0dBekF5eGc4VUI0V1hHT1VheW9KTThkNUdibkNLU1BTeGVBWTVRYW1hN2ZSd2NXeWZQY0N2OU14enY2ZUxXSEo3dGdfVUhubDhWNENLbzBpZjlEVlFNTkJ5MGVWQV93NWUtZXZZN1kyVXlCVEVxQjhuZEJkOW1CTVpDQ2w3LTk3RmFfSG1RVHZZaDZYX0kyVUNXTS12b1Zud2s4QjBmcC1peUJSVDJsOXlfQ0Z1ZG5FS0hDczZMTHhwT2UyeWRKTDdTTHVzMGhBYmNZWmpGZ0hWdjJxWUM1LXBuTXNxVkxUMlowd0FDaVVhWWctSmRxejN5T25LVjlyLTFCSlBaeWZFWDM0cHdGX1I5aTIwTEhGbDNlT3hOV3pSQlpsY2dDMEEwaXhHd0V5Q3Q2OElUMVlIMjA3NDdYUHo0SGNWa2dvMFdJYnZfdEFjQlBjTnIxendGZEJXOU9UZWZnMVlfRlEybzJYUGJtT3EwbUZINGh6cE5HX2xlQkQ1ajl1aWVXTjRIWXNrWF90T3QyRHZKVE5KYlVZVktjUDBldU0zLUZVTHRZcFE?oc=5",
-      "level": "danger",
+      "level": "warning",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgdBVV95cUxQdmRqZ05SajFxMjVhdnkwWlhpRVFDazNjOTkxalVtUFpXSmU2LWxQTzY1WkhxaWlKcS1p..."
     },
     {
-      "id": "news-tqzehwv",
+      "id": "news-3usdk0l",
       "province": "prachinburi",
       "title": "น้ำท่วมนครนายก เตือนเลี่ยง 8 เส้นทางระดับน้ำยังสูง เช็กก่อนเดินทางที่นี่!! | The Bangkok Insight",
       "date": "Fri, 09 Oct 2026 07:00:00 GMT",
@@ -439,7 +419,17 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE5UeVc5YjV6RmdrMTBldVFxWThWUlN6R2d6Vm9TSk90S25YOXozY09tSUc2NVVZemhEYlZo..."
     },
     {
-      "id": "news-sktydhc",
+      "id": "news-gqzfca9",
+      "province": "prachinburi",
+      "title": "เช็กก่อนเดินทาง น้ำท่วมนครนายก 8 เส้นทาง รถเล็กผ่านไม่ได้ 2 จุด",
+      "date": "Fri, 09 Oct 2026 01:13:14 GMT",
+      "source": "TNN Thailand",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43MkhNNGdHQ0tjMEFNM2tleGRrT3dOeUZxa3FqNDBZXzRBZFc3TDBCMzRPTnFDYnZWWnNOS2JXekV0TkFNY21XX0IzSDkxa250NmNZ?oc=5",
+      "level": "warning",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE43MkhNNGdHQ0tjMEFNM2tleGRrT3dOeUZxa3FqNDBZXzRBZFc3TDBCMzRPTnFDYnZWWnNO..."
+    },
+    {
+      "id": "news-r11zxqe",
       "province": "prachinburi",
       "title": "แนะเลี่ยง! ทช.เผยถนน”นครนายก” น้ำท่วมหนัก 8 สายทาง รถสัญจรลำบาก",
       "date": "Thu, 08 Oct 2026 07:00:00 GMT",
@@ -449,9 +439,9 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWMUZYR2tzOC16TnB0OW5KbG5Ed0hrTlhYdmU2ZG9obTBtMHVPSWVDaEFIdXVXYTlPSzI1..."
     },
     {
-      "id": "news-zv2mfkh",
+      "id": "news-a5k4ju3",
       "province": "prachinburi",
-      "title": "FLOOD: น้ำท่วมบางคล้า–ฉะเชิงเทรา วิกฤต น้ำท่วมขังและเน่า หวั่นได้รับผลกระทบน้ำท่วมปนสารพิษจากปราจีนบุรี วอนรัฐบาลเร่งระบายน้ำ ทุกข์ระทม พืชผลการเกษตรเสียหายหมด วันนี้ (8 ต.ค. 69) The Reporters ลงพื้นที่ติดตามสถานการณ์น้ำท่วม อ. บางคล้า จ. ฉะเชิงเทรา ซึ่งน้ำท่วมหนัก โดยชุมชนในตำบลปากน้ำต่อเนื่องถึงเทศบาลตำบลปากน้ำได้รับผลกระทบ เนื่องจากน้ำท่วมถนนทางเข้าและตามหมู่บ้านต่าง ๆ ยังมีระดับน้ำที่สูง ซึ่งตั้งแต่ทางเข้าโรงพยาบาลบางคล้าต้องใช้รถยกสูง ทำให้ต้องมีการย้ายอุปกรณ์และแพทย์บางส่วนไปที่โรงเรียนดาราจรัส ประชาชนต้องใช้เรือโฟมเดินทางเข้าออกเพื่อหาซื้ออาหาร The Reporters ร่วมกับทีมกู้ภัยฮุก 31 ได้นำข้าวกล่องมามอบให้ ทุกคนบอกว่าอยากให้น้ำลดโดยเร็ว ซึ่งน้ำท่วมครั้งนี้หนักกว่าปี 2554 และปี 2556 สำหรับหมู่บ้านในตำบลปากน้ำ พบว่ามีฟาร์มเลี้ยงไก่ชนอยู่หลายหลัง ต้องนำไก่ชนมาอยู่บนถนน รวมถึงการอพยพมาอยู่ในเต็นท์บนถนนมากกว่า 10 วันแล้ว ทุกคนยอมรับว่าได้รับความเสียหายอย่างหนัก โดยฟาร์มไก่ชนแห่งนี้ไม่สามารถนำไก่หนีน้ำได้ทัน จึงทำให้ไก่ตายไป 20–30 ตัว สภาพน้ำท่วมขังที่เริ่มมีสีดำและมีกลิ่นเน่าเป็นสิ่",
+      "title": "FLOOD: น้ำท่วมบางคล้า–ฉะเชิงเทรา วิกฤต น้ำท่วมขังและเน่า หวั่นได้รับผลกระทบน้ำท่วมปนสารพิษจากปราจีนบุรี วอนรัฐบาลเร่งระบายน้ำ ทุกข์ระทม พืชผลการเกษตรเสียหายหมด วันนี้ (8 ต.ค. 69) The Reporters ลงพื้นที่ติดตามสถานการณ์น้ำท่วม อ. บางคล้า จ. ฉะเชิงเทรา ซึ่งน้ำท่วมหนัก โ",
       "date": "Thu, 08 Oct 2026 07:00:00 GMT",
       "source": "Facebook",
       "link": "https://news.google.com/rss/articles/CBMi0gdBVV95cUxOalRXSzBub2wwR09WLTZHRDlZazJnN09kcjdLdGJOYkFKM2RhU004eXhjdG05b1REeWIyaEVHOGU4NHNqWVlEeW4zOWxDUGtEOGxrX25icUl3OUZORmFxMnJEYlRwcUlpeFRuS0JKbXBaU01yYWMzWW9mdEZNdFFRRTlWN0JUQ1pOdHVmMDFQM21iNUpnTmtxaTQzc1IxRlZCU001T1I3YUo0dHhNR0YteUNIc3hZbkF0YXpmeFVaSm1uVkZpWEdRczRyNVphbzF6ZUdZa19URVAtQXZDUjhyTTl2QUdod2MtRkhXelVDZ3lIclhFQjJVbG01Y3V5eGlZc0ZGLW1aTVd5YTE5d01HWTVzLVVIYlYtMXNmcW1mcUpycVByT25rWmlyRnZaaUdrWWtjbnhwQlBGaEFwVlMxU2RLNndtdTVUWDdvdkhsVEpBS21hMDZyZ3czdk1CQy1SMEp1QnBua3ZPdFNaTzFyYkx2bTY2WFYyWUdKRDVaRDFUVmxDd2E1LXlnQm5SRVV1RXNrREo3dDlzMXVMNzloZFRsVFhOUk1fUE5DcEl2RndOMUhack9Pa0pZX0FxclZxQ0s4SkZWeF92SlEwQUp3UEdTNmZJaUV4UkNHSkEwYXprbEhENVdpM0FvY0JSUWxCVjNiNDk4MFR5VjlpUWg4azMwX2JiVGJFTEhxY3hzLTRMazhvRjdfYWtTWTMtMlBnQ2tud2NjdWlPVHZJRFBBLVAteDlkVFVTNGg4NzVYdkU1U20tM1hjOTI0ZUhyS1BrRHBUMUVMTGY0S0t5cWpvYlRRUGV4MV9BMkNvb09hS0FJZWVqZjVIZjEyeC1rNGFPY0pEbHU4U0xRY0tQWm9RaENITUR0UzB6MjRKN2h3TkhlUHphZllPQzc1WHFieGJIbWhJUzFFdGFtYW1TaWQ4Z09uMElBM3A1bHpPMHdvb2pzU2hQZFRYUzdCdWZMZloya2ptOVNRLUppSTMzU0M1bnQyNEF0NTRwWEU1UlBfRGhvamp3Wk1Gd1dfeFlLbHJiVDlMY2g2UGotRWRoS2pZZU9DeUhSV0tZcWV6MlJLN0JwQ1NIRy1JZEhlTWhwd3ExLWxDYnZ4MXZEZHNsTlc5VW1VNm1rdzdDUDdRMTFGN0xnOVVaWUxNcnR0VUVtV18wV0tqNGhydzVQOTRKcXFaenhJS0EwM3JDel9BR1UzX3p6MFR4aVBuRVQya1ZCVWdYbGFjSEkwTWRiSjBGWDJEWUJVUW5CdDdtX1RnUVlvS2Q2NGRMN0xBY0tKRHJSN2VPc3c?oc=5",
@@ -459,27 +449,7 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gdBVV95cUxOalRXSzBub2wwR09WLTZHRDlZazJnN09kcjdLdGJOYkFKM2RhU004eXhjdG05b1REeWIy..."
     },
     {
-      "id": "news-x882es6",
-      "province": "prachinburi",
-      "title": "อัปเดต! น้ำท่วมทางหลวงทั่วประเทศ 118 แห่ง ตัดขาดผ่านไม่ได้ 16 จุด \"ปราจีนฯ\" จมหนักสุด เช็กเส้นทางเลี่ยงด่วน",
-      "date": "Thu, 08 Oct 2026 07:00:00 GMT",
-      "source": "สยามรัฐ",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9Nblh3bGxuWG5IX0xMOVJUdU5mR29aLW5vYjhhZ3Frc283R3dYc1ZOMGNSREdOVlNRT19VR3hXMHVyTFotT3U1ankxSnNNVk0?oc=5",
-      "level": "danger",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE9Nblh3bGxuWG5IX0xMOVJUdU5mR29aLW5vYjhhZ3Frc283R3dYc1ZOMGNSREdOVlNRT19V..."
-    },
-    {
-      "id": "news-0l5gt89",
-      "province": "prachinburi",
-      "title": "นายกผู้เลี้ยงไก่ไข่ เผยน้ำท่วมแปดริ้ว เสียหายกว่า 3 ล้านตัว ไข่หายวันละ 2 ล้านฟอง",
-      "date": "Thu, 08 Oct 2026 07:00:00 GMT",
-      "source": "ข่าวสด",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KcHFIOThSWndsckFRa1ZyenhwX2xRQ3RSTWwwZWxzdXdwbk1BSkFrUFRhdUh4djQ3Vjl6a29aamItaFlhNFA2R0RzbHpwQ3lHZ1hkLV9jdDZXd0ZVZnBzaUpEWTlTRGJHVU9xVDY4RnVXQW4wQVE?oc=5",
-      "level": "info",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE9KcHFIOThSWndsckFRa1ZyenhwX2xRQ3RSTWwwZWxzdXdwbk1BSkFrUFRhdUh4djQ3Vjl6..."
-    },
-    {
-      "id": "news-k0mfre9",
+      "id": "news-qykzz1f",
       "province": "prachinburi",
       "title": "น้ำท่วมปราจีนบุรี เช็ก 11 เส้นทางแนะเลี่ยงไม่สามารถสัญจรผ่านได้",
       "date": "Wed, 07 Oct 2026 09:25:12 GMT",
@@ -489,7 +459,17 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE5DTVVZcFdvbERHTGtBRk1mY2FHcmtGanlobWVYSmJNMm8xZ0VhaGJnX0M0ckV4QjZNMkdH..."
     },
     {
-      "id": "news-yi97bjh",
+      "id": "news-vmp7f1z",
+      "province": "bangkok",
+      "title": "'ธีรรัตน์' จวก กทม. เมินน้ำท่วมถนนเจ้าคุณทหาร ทำนิคมลาดกระบังป่วน",
+      "date": "Wed, 07 Oct 2026 07:00:00 GMT",
+      "source": "เนชั่นทีวี สถานีข่าว 24 ชั่วโมง",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE42OEFwUnNLRnlkcHpobGd5WDQ4LVpYaFRQcGNHeFhZd0RBcW9IWmcyZldGNFVWc000NjRMQkNwUkNvTGNEYWUyeUJDbmt1d29fbldwOHdnMmFVVC0xNUFBMHFR?oc=5",
+      "level": "info",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE42OEFwUnNLRnlkcHpobGd5WDQ4LVpYaFRQcGNHeFhZd0RBcW9IWmcyZldGNFVWc000NjRM..."
+    },
+    {
+      "id": "news-w4d7my2",
       "province": "bangkok",
       "title": "อัปเดตน้ำท่วมถนนสายหลักในกรุงเทพฯ เส้นไหนผ่านได้- ไม่ได้",
       "date": "Wed, 07 Oct 2026 07:00:00 GMT",
@@ -499,7 +479,7 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE94WnhwTDc1ZTZzV3QzU1h6TTRlMG1iVk9rbWxVRE8xWUJkall2ZFI3NVAwSVcxQ2E5YTlF..."
     },
     {
-      "id": "news-p51g52l",
+      "id": "news-p67hw9l",
       "province": "prachinburi",
       "title": "น้ำท่วมปราจีนฯ ทช. เตือนเลี่ยง 11 เส้นทาง น้ำท่วมสูง-ถนนขาด รถผ่านไม่ได้",
       "date": "Wed, 07 Oct 2026 07:00:00 GMT",
@@ -509,17 +489,27 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3eURJVVRuR1RVcUpielhkVWpKUWExc2RPWE1IM05ab3RXeWVQaEtnWUlWQm44TjdBUWlJ..."
     },
     {
-      "id": "news-k6snfx9",
+      "id": "news-74voczw",
       "province": "prachinburi",
-      "title": "ปราจีนฯ ยังท่วม! ‘บ้านสร้าง’ รับมวลน้ำเต็มพื้นที่ อ่วมหนัก 11 เส้นทางถูกตัดขาด",
+      "title": "น้ำท่วมปราจีนบุรี ชาวบ้านปักหลักสู้ภัย ยกที่นอนขึ้นสูง-ใช้เรือสัญจร สะท้อนนี่ไม่ใช่ความเคยชิน แต่คือการเอาตัวรอด วันนี้ (7 ตุลาคม) ช่างภาพข่าว THE STANDARD ลงพื้นที่ติดตามสถานการณ์อุทกภัยในพื้นที่หมู่ 11 บ้านสามพอก ตำบลบางแตน อำเภอบ้านสร้าง จังหวัดปราจีนบุรี ซึ่งได้รับผลกระ",
       "date": "Wed, 07 Oct 2026 07:00:00 GMT",
-      "source": "เดลินิวส์",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9HZG02MjIzN2VVRG44bnVJdkVXMGtvbE1KVDktSkxBcGFzbVFROHI5cERlclJuczhaeXlWWTk0WG9tdEpseVZ1T1pjUVkzM0szcHBj?oc=5",
+      "source": "Facebook",
+      "link": "https://news.google.com/rss/articles/CBMihghBVV95cUxNY0JOSFFaelhNZmZlUnByU2hFTVkyOGYzM1R5eUI5a3NsUFJ1OG56RFQwbTJBNTVRRVBoTTVVQUlqa0NESUtqV2hEODF6Z1dHM0hHc1RKNS1WWlJ5cDBPQkNaUHE3X2t1UUZYazBaTzM0Vk1xYVQ5NGVwUUxaUnBaR3RIUjZaQjNZWF9VWVl3cDFvejBnNnAtRndLYzBmaTlCNFdhTmJBT2hyUmFIY0ktZWFUTTUyc2lRdE5fTXgwLTAxbUJpV2gzU1FZVVNnV3lXSXdxOV9YYWI4VGtMUEJLc0RETGtONUZvMU5tdDM2M25Qc1ItNnJwaFRlNVhFc3NwWTJmSm1LZnRFdXk1bmpoUy1ham5JOGgza2NhMnhZNW5rM05UaXM4aFRFS0lQdlNQeFVMQ2ZJLUVWaVdMTXZkb3RPelY3eXlqbk14cnl4X1hJdWN3SVZNWGhXeWFDNGg4bHA5V2RReENlWEJOTkFPbndHMnZkSFdaNGZ5N2xtOFNaSlpFYzJXQy16eWFKeUo2UUU0WmJ1R1Nrc1RFODhhbENXR1VCSm4wZ004T3pYNWlubTJYT29WZi1rOHFNSUllU3ItV3JveGlxM3NkQW81X083WU10eVg3U2VsOEtoaDB2c0lDVmgxcFFSTGpDX0pkc2J2Q0ltRWpTUEhpQmhpZFhaNzFVUGFCTEpuZEx1M3hsQ2tTN3lWTlZhNlZjQXBGLUhFN0xnSko5NnpLUnViTXNTOG1kSUNGNjZHNW15SlZ4S0U1R1VXWTVHOW5kN0kwdkZVNEdpZmFDUXdCbGszNW9rNlpQODgwcERXN0ZLNmNsZ1A4SkJVWXQyUW04R2pJcjBRbWM3b0NJeWhzcUZwSktDb2RrMVRCRWU5QzBWME1wZnR2RXBhOEQtTmw0OXNnTmplN2dhUmxYM1BYdmozc2ZyUFBEdXZCclFlN3hKdl9xMHg4bmUtMWJUaUtGdHNBdExrWjJZanB0ME5KNHJZb0c5MnN4TC1jMkZaem1tZlhKcGdxXzJ3d09sSVBCYjl2dkFFd3lwUlptbGE2Zk4wRklPN2EtSHZNbEhTRE5MTGUtNV9SVDZ3MDJtN1lPWGxxcmo5dVdHSDBVWDNEbmtSbmctSUxHTXk2MlJlaFptcWZyMHRVdG9qdDJEVXlmajJlazIxZzFfWWVLVkRITEtnQVhpd29Qb2JBamNGT0VhZFhoWTNFNWs4eDhKQmRzNkR4VGNfQjN3aEUyNXowdDlJbnJDbG9BbVBUS21TV0RQTU1hZlVTTm9pelFaZVBFWFIxMy1SY2hFRzUwN0FESUFYTlR1NFdLMExFUlJQNXc3ZEY0YVBvYjNQQ2tQNkpRZEN6aWkyWWVB?oc=5",
       "level": "info",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE9HZG02MjIzN2VVRG44bnVJdkVXMGtvbE1KVDktSkxBcGFzbVFROHI5cERlclJuczhaeXlW..."
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihghBVV95cUxNY0JOSFFaelhNZmZlUnByU2hFTVkyOGYzM1R5eUI5a3NsUFJ1OG56RFQwbTJBNTVRRVBo..."
     },
     {
-      "id": "news-massn0g",
+      "id": "news-xjl89rb",
+      "province": "prachinburi",
+      "title": "เช็กเส้นทาง! ทล. อัปเดต น้ำท่วมทางหลวง 18 จังหวัด รถผ่านไม่ได้ 21 แห่ง",
+      "date": "Wed, 07 Oct 2026 07:00:00 GMT",
+      "source": "bangkokbiznews",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53NzBSaS15RUVUVUtMTUNlTVBVMHhOdkR3eWtERmNrYUdlNVUyUGVIVzVOY1JSeEZTTTBNNGdiLTFmZDc1SThiOVVlOFhLTDR2ZGZDa25jM0Fvb1dYM0xSR29yaF9hQQ?oc=5",
+      "level": "info",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE53NzBSaS15RUVUVUtMTUNlTVBVMHhOdkR3eWtERmNrYUdlNVUyUGVIVzVOY1JSeEZTTTBN..."
+    },
+    {
+      "id": "news-9wj34x4",
       "province": "bangkok",
       "title": "อัปเดตสถานการณ์น้ำท่วมถนนสายหลักในกรุงเทพฯ ข้อมูล ณ วันที่ 7 ตุลาคม 2569 เวลา 06.30 น. อ่านต่อคลิก >>> https://www.fm91bkk.com/newsarticle/80049 #กรุงเทพมหานคร #กทม #น้ำท่วม #ข่าวสวพFM91",
       "date": "Tue, 06 Oct 2026 07:00:00 GMT",
@@ -529,7 +519,7 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAdBVV95cUxQM0ctdk1sdDFHNF9SZktqWGxmYW4yOFR6UXkxc1FkNUxDd3pRRDRJck5qME5GMC1OYTB3..."
     },
     {
-      "id": "news-l6b4anx",
+      "id": "news-098b9m4",
       "province": "bangkok",
       "title": "เช็กก่อนเดินทาง น้ำท่วมถนน กทม. \"ฉลองกรุง-หลวงแพ่ง-ลาดกระบัง\" หลายจุดน้ำยังสูง",
       "date": "Tue, 06 Oct 2026 07:00:00 GMT",
@@ -539,27 +529,47 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTFBuTVZsQzMxNWpkX1NmQ29kWlFSdVZKNEIwN1J4aGcwMFpnOENLNnlSTnE0UjRpRlVRd2Zf..."
     },
     {
-      "id": "news-0e4mud9",
-      "province": "prachinburi",
-      "title": "รัฐบาลแจ้งประชาชนเลี่ยงถนนสาย นย.3001 จ.นครนายก แนะใช้ ทล.305 ทดแทน",
+      "id": "news-11aeyga",
+      "province": "bangkok",
+      "title": "เช็กก่อนเดินทาง! เปิดพิกัดน้ำท่วมถนนสายหลัก กทม. ลาดกระบัง-ฉลองกรุง-พหลโยธิน อ่วมหนักหลายจุด",
       "date": "Tue, 06 Oct 2026 07:00:00 GMT",
-      "source": "thairath.co.th",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrY2gyQksyM1RrdTlPaWk3MUxlaTI3YkVjQkpTR3RBaUhXbTdRcGpHS0I0eVV1R1IzMXYtMVVaTkxQYmV5aDdhX1NFU1hOdWI4QmQwcHlHWmRfcVk?oc=5",
+      "source": "สยามรัฐ",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5KX2RJcnRpdEZzbW1aZmNhN1lWU2ZDb0pIaTZENGpxTXkwRmNhLWZ3OWdhcE8yMnRZUElwNE5aNDJnWUVpVXJXNjBNUEM?oc=5",
       "level": "info",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrY2gyQksyM1RrdTlPaWk3MUxlaTI3YkVjQkpTR3RBaUhXbTdRcGpHS0I0eVV1R1IzMXYt..."
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTE5KX2RJcnRpdEZzbW1aZmNhN1lWU2ZDb0pIaTZENGpxTXkwRmNhLWZ3OWdhcE8yMnRZUElw..."
     },
     {
-      "id": "news-98lqrgn",
-      "province": "prachinburi",
-      "title": "มวลน้ำท่วม ไหลทะลักเข้าฟาร์มหมู ในปราจีนบุรี เส้นทางถูกตัดขาดขนย้ายไม่ทัน สุกรจมน้ำดับสลดกว่า 2 พันตัว",
-      "date": "Mon, 05 Oct 2026 09:13:00 GMT",
-      "source": "สวพ.FM91",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5RUGxlWWE2enBwQXNOWFRfU1hsamw1cFBpN3RuYlJjdmRxQ3FhRHBIVkU5SjUteXE4OFdEbFZacG1rTGU0dXV6SUtocDJ1NG1lNzdN?oc=5",
-      "level": "danger",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE5RUGxlWWE2enBwQXNOWFRfU1hsamw1cFBpN3RuYlJjdmRxQ3FhRHBIVkU5SjUteXE4OFdE..."
+      "id": "news-7zre0kk",
+      "province": "bangkok",
+      "title": "กทม. อัปเดตล่าสุด จุดน้ำท่วมถนนสายหลัก \"ถนนฉลองกรุง\" น้ำยังสูง 15–25 ซม.",
+      "date": "Mon, 05 Oct 2026 07:00:00 GMT",
+      "source": "thairath.co.th",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5TNVBqV2VwdHkxcU5fOTdVcGxmQXkyOEJsbGdJQU9UMHVQVmlFOXVUcjlTckRkMXFQclFLZ0swZnN4MWNiaTZPWVAyYTRqb2hBSU43OTFVOEVtQ1k2dVNrOFNzUQ?oc=5",
+      "level": "info",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE5TNVBqV2VwdHkxcU5fOTdVcGxmQXkyOEJsbGdJQU9UMHVQVmlFOXVUcjlTckRkMXFQclFL..."
     },
     {
-      "id": "news-vruvfx9",
+      "id": "news-o7f6gw2",
+      "province": "bangkok",
+      "title": "กทม. อัปเดตน้ำท่วมถนนบางจุดยังสูง-เช็กสถานะเงินช่วยเหลือได้แล้ววันนี้",
+      "date": "Mon, 05 Oct 2026 07:00:00 GMT",
+      "source": "TNN Thailand",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5USVhickUxUkRQbVZXWGZzSlNoU3g5NXQ2ZzFMa2dFdy1Kc0NUeXVYSXJ5dVVid2trU3pqeGVJQXRsQ0NKYWhiZGRPQi1lN1VweHBMMg?oc=5",
+      "level": "info",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE5USVhickUxUkRQbVZXWGZzSlNoU3g5NXQ2ZzFMa2dFdy1Kc0NUeXVYSXJ5dVVid2trU3pq..."
+    },
+    {
+      "id": "news-e4ug8kf",
+      "province": "bangkok",
+      "title": "ทันข่าว 16.00 น.",
+      "date": "Mon, 05 Oct 2026 07:00:00 GMT",
+      "source": "Thai PBS",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lcTEyOHVUYUJwcjFCYWppZ1RDUWhRR1p4aXhneERldFpKU1ZnVXR2TU1RMlJHZV9WNWkwc05CZ2JyS0M0NmUzUm1XVml0elBTQjdYVmRTTmpQWHdDdlI1VHNWaU1Jb0E?oc=5",
+      "level": "info",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lcTEyOHVUYUJwcjFCYWppZ1RDUWhRR1p4aXhneERldFpKU1ZnVXR2TU1RMlJHZV9WNWkw..."
+    },
+    {
+      "id": "news-4ka201h",
       "province": "prachinburi",
       "title": "5 ต.ค.2569 เวลา 16.00 น. ทล.304 จากสี่แยกบางคล้า มุ่งหน้าฉะเชิงเทรา ก่อนถึงสี่แยกคอมเพล็กซ์ บริเวณใต้ทางรถไฟ น้ำท่วมถนน มีผลให้รถติดยาวประมาณ 1 กิโลฯ // กลับกันขาออกไม่มีปัญหาวิ่งได้ดีกว่า #น้ำท่วม304 #แยกคอมเพล็กซ์ #น้ำท่วมฉะเชิงเทรา Cr.ชนัส ทองโชติฉัตร",
       "date": "Mon, 05 Oct 2026 07:00:00 GMT",
@@ -569,17 +579,7 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3AZBVV95cUxPbnJLWktHZGhIVHh3eVVVTy1LU282anBKbXRjUFJ6bkNrTzRzSTZXck5iRkpGSlkwZXJ2..."
     },
     {
-      "id": "news-m2lpxgj",
-      "province": "prachinburi",
-      "title": "เร่งขนย้ายซากสุกรกว่า 2,000 ตัว จมน้ำท่วมฟาร์ม เจ้าของรับสะเทือนใจ เห็นหมูทยอยตาย",
-      "date": "Mon, 05 Oct 2026 07:00:00 GMT",
-      "source": "thairath.co.th",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91dHV5YzU5dVZYSmItVUN3QURLUThNSDhKMEhjRjZFRUJ4RThqQlFVZ0ExS3lqd0ViVXdGNWlDM0FVWFdLUnYxdWNyVERLUW9uNGkzMWVXZFVxZHNUY1BR?oc=5",
-      "level": "danger",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE91dHV5YzU5dVZYSmItVUN3QURLUThNSDhKMEhjRjZFRUJ4RThqQlFVZ0ExS3lqd0ViVXdG..."
-    },
-    {
-      "id": "news-gj95izt",
+      "id": "news-jynz9xu",
       "province": "prachinburi",
       "title": "อัปเดตล่าสุด! น้ำท่วมทางหลวง กระทบ 11 จังหวัด ผ่านไม่ได้ 39 จุด",
       "date": "Sun, 04 Oct 2026 12:02:20 GMT",
@@ -589,7 +589,7 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE80clppSUJyZXA5bVdBOGs5dXBuV2ttWFExWkdzRVIzc3VmV0xvcXpDSk1RV3VYLXd5NEJm..."
     },
     {
-      "id": "news-iwww5jh",
+      "id": "news-pcj373n",
       "province": "bangkok",
       "title": "กทม. อัปเดตสถานการณ์น้ำท่วมถนนสายหลัก รถเล็กหลีกเลี่ยง ห้ามผ่าน",
       "date": "Sun, 04 Oct 2026 07:00:00 GMT",
@@ -599,18 +599,8 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vZklUZFdhZ2tTb1R0ZkJjNDlySGpUYlBVc1dsZ0pzd2VjTWtLWGJRZVBmYXptN1A2V1p0..."
     },
     {
-      "id": "news-zndujti",
+      "id": "news-fg016h5",
       "province": "bangkok",
-      "title": "FM91 Trafficpro. . 🚨 อัปเดต ทล.305 กม.41+800 หน้า มศว องครักษ์ รถเล็กควรเลี่ยงเส้นทาง 📅 วันที่ 4 ตุลาคม 2569 เวลา 20.00 น. แนวกระสอบทรายพังทลาย ส่งผลให้มีน้ำท่วมขังบนผิวจราจรสูงประมาณ 20–35 ซม. ⚠️ ขณะนี้สัญจรผ่านได้ลำบาก 🚗 รถเล็กควรหลีกเลี่ยงเส้นทางบริเวณนี้ 🗺️ ผู้เดินทางทั้งมุ่งหน้านครนายกและมุ่งหน้ากรุงเทพฯ แนะนำใช้ ทล.33 ถนนสุวรรณศร (หินกอง–นครนายก) เป็นเส้นทางเลี่ยง สำหรับรถที่จำเป็นต้องผ่านบริเวณน้ำท่วมขัง ⬅️ ฝั่งมุ่งหน้านครนายก ให้ขับชิดซ้าย ➡️ ฝั่งมุ่งหน้ากรุงเทพฯ ให้ขับชิดขวา 🙏 ขออภัยในความไม่สะดวก และขอให้ทุกท่านเดินทางโดยปลอดภัย 📞 แขวงทางหลวงนครนายก: 093-615-2278 💬 LINE: @NYDOH ☎️ สายด่วนกรมทางหลวง: 1586 ตลอด 24 ชั่วโมง :: แขวงทางหลวงนครนายก กรมทางหลวง",
-      "date": "Sun, 04 Oct 2026 07:00:00 GMT",
-      "source": "Facebook",
-      "link": "https://news.google.com/rss/articles/CBMi0wZBVV95cUxOWUpBYUZ0c1lLMkdNVlE5R09NVkMtdGd5Z3NfMkVvRUdNUnhSSkNLb2JPd0I0Z2JsV0IyYVdpWUZLdklQTzVRSlhfVGpFcWFpTG5kVGJZRmxnRFNTdlR2bWZMbEwzalY0N2NrTGRHcXNtaU9tM0c0N01PYlVQOUlyWm1lNzNVSUtkUVNiaUlwTVRUbTNhOXpSUDI2ZDZTWWluckpnMXNkaXpVakxaemlJd3pMRFlvSUFBZkYyT1RScUdUUmVkazF6ZkU5SUZUM2ZGenhwemliOVdnLUJXdmRIaDk3S0hheFZHVVhwQm1fQjNfMW02cXNlQ2d2V0U4blRoME9oS3JxdXZqb3ZSTENUaHo3Y0gtREt6WDJPWTRXdGRaNlF4NUREZE4yRUtuZHI1djBOeWMtNjJtMVJTUEJlSFc3QzdOMEFVcHppVGQteHdkV2JkZVlPYlgzY3BIcHVXM0lqLTBHNzgzM0xJd1FWdnd6QTZJMlhYRDZWa251VXZ2dFg5aWRNVUhHYUZDcmpvaXg5UDhyZ1VyV0lmd3JnTXRPOVNuOWpVOHMxcGR1VzhOMm9XRlcyQUxhSmRJeWFJT0pUbnVtRkxkcHVhVzFTdUlxeV92MU9PQloxMzBCSFgwM2lqc3dMUTVhUkQ3VDlVRWNERlBRVTZLanVWQmpuLUd4cVRrWVZpRjVQVEVOMzhrb2ZPQk4zUUx4XzFzZGdUeVNwQUFhZzlNOElJSHZZNl9nTXFHa2czVV9XQ1I4M2ZBak5XenhVVGxQbEI4eW9TMXM2S29qUUZpQ1ZfaUI0eVRYSldHbzk4TFk3QThsN0YwaHpFdzF5ajVSS0pjcHVfVXpTaXdlSzlSdTdVTXFUTEwyQzZKcUNiNnhDaHVVbkQ2M2tpc0M5TGVCZ1B2dWZ1UXJCRFpEZUl1b1J1LUN1YWFZbi12Z01zMk9PMnBzUDNNTTFRcmMxLUkyOEhEd1V6b1JJY1RCajRRWHlVekJlU3Z6N1RUOEJuX3EzZjFWS2tvU3pmcUNuc3V1RHBlRFJwdXVhaDVzVGphME5qNXVWQXlaV2pKR3AtYkFpcmV5NDZ5cnNmTXFxdm5nZHpsUVpOX1BKRlp2Smo2R0pPSmNVbml3QQ?oc=5",
-      "level": "warning",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wZBVV95cUxOWUpBYUZ0c1lLMkdNVlE5R09NVkMtdGd5Z3NfMkVvRUdNUnhSSkNLb2JPd0I0Z2JsV0Iy..."
-    },
-    {
-      "id": "news-bm6ho0u",
-      "province": "prachinburi",
       "title": "เช็กเส้นทางเลี่ยง น้ำท่วมถนน 19 จังหวัด ทางหลวงพัง 156 แห่ง รถสัญจรไม่ได้ 39 จุด",
       "date": "Sun, 04 Oct 2026 07:00:00 GMT",
       "source": "thairath.co.th",
@@ -619,14 +609,24 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tRzNNVUE1bFdVRXgzRmpOampJc0pTQzlmSVh4V0tZNmU1TzlpeGlVX0xQaU15aklyUnRz..."
     },
     {
-      "id": "news-sqx8hym",
-      "province": "prachinburi",
-      "title": "จ.ฉะเชิงเทรา เตือน! เฝ้าระวัง \"แม่น้ำบางปะกง\" ล่าสุดปิดเส้นทางบางขนาก–คลองเขื่อน เป็นการชั่วคราว เนื่องจากน้ำท่วม | สวพ.FM91",
+      "id": "news-o1xii2d",
+      "province": "chonburi",
+      "title": "บ่ายนี้ (5 ต.ค.) พัทยา ระวัง Rain Bomb ฝนตกหนัก ‼️ . พื้นที่ต่ำเสี่ยงน้ำท่วมขัง ขอให้ ปชช.ในพื้นที่เฝ้าระวังอย่างใกล้ชิด . #ไทยคู่ฟ้า #สื่อสารรัฐบาลไทย ------------------- 👍Website : www.thaigov.go.th 👍Facebook/ X : ไทยคู่ฟ้า 👍YouTube : ไทยคู่ฟ้า ทำเนียบรัฐบาล 👍TikTok : ไทยคู่ฟ้า (@thaigov) 👍Instagram : ไทยคู่ฟ้า (@thai_khufah)",
       "date": "Sun, 04 Oct 2026 07:00:00 GMT",
-      "source": "LINE TODAY",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hUnRFV01pSW5XaVlpdkZmWTQyZ3NxZUp5X1lyZEdYZG9zYXFfcm1EcjhGdTk3b1hPRmNabHpXYTZadnlmV2txTGt6LTZvYjI0Q3pyeF93?oc=5",
+      "source": "Facebook",
+      "link": "https://news.google.com/rss/articles/CBMi6wZBVV95cUxOSUV4VjZTaHFVb0JoUGRuU1BpbldJbmFET3lvUlBqMUt1Vk52NXpyN0l4Q0hhdVRCYTZlX3ZNS1RpcG5jOHpzYlU2eGJLdS1Lc3Ffbmdvbnp6N2NialVLdWNtSF8yYVgzSWtyUzNQYmdndWkzcVVJcWgtTkRqSDNLNENieGx1bHVxaWhrd0lBY1FpMHF5OHpvTVU1SHpXWFNuQXVMZnNIbURQTVkzZXdvcTViVXpWVmtmbzdMRDJocXItMzMwa1Nad0JRUXJTWDJzRmNpNVc0a1dyODRPQjhYWVhyVGtJblM2a203N1dtM01Mek1mQm0wTzJKY3lGV3VkdWRYSWl5c2xod2ZDb2szNW9LSl9RUEwzV0g3TmhSYTNyUGJlbWxvS0ZHRGRfUGNaMlA0N1JHcVZ2ZXVfRkFYRFhNaldtWXRqWlFIcFQxYWktWTFwX3EySDhsQ2dCMXFyWGc3MEhnQ0tudnp0VnhOVFJ0SWs4T0lTWjJ4WUZwN1hLVnVnQy02VUZpdnB1VjNlaWFJZGZIRUlJbmZGcEJmMmZXaUpuckRxQkZja0M4ZDdVVWY1UlZ4WGxCMEhlZUVFbzJ3ZG1lRlhJTF9sdnZqRjE3THlzdXNyNmZwNG1laHpqQlFmb3dFaE56dGFTR190TUFCS1phQWd5OHQ1ckdyRFgwZHVic1ZydG9ZOHc5YXRSZnRPSmlDTEY1YVk3Mi0za2FUdFFWREg1RVNLLVdzZkJ2ODNLZExsV0JnQURQQ0RmeEdNRFBDTHpPT0FMUGpZSURsYnN5Ry1zLW8wcUM2cmJGbWwtTHF6dnNEQzNueC15dzNKY2lndkpxRU02VjJyMExiZnF0MERXd01jRFBNTmhSZjJoLVljNmh3cXpJc2piMEo1UGs3bWF1dTRoeXVkRVBFOHpPWUxEMWhrY01Ud2NWcjFjSnJWSmgwWDQ5clRhcnVtYS1Cd2lmYmxwVW9IS3R3MmRaSUZvYkVfQzlja3VjZ1h6amJ3UEZRUnhjYjRuX2JLQndLdGpSSjRka1B1eHR2d0dGaVFHN3FzTjVVa1BuQUdLRVNlUHMyVUdRQTlPYTNsMlowMUN5cVQ1TzNfUHdYTHl6YzhrbWZQQU9mY3RqWXJoaVlsYlEzZHhiMEhsYkY4QlpZMGlmRQ?oc=5",
       "level": "warning",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hUnRFV01pSW5XaVlpdkZmWTQyZ3NxZUp5X1lyZEdYZG9zYXFfcm1EcjhGdTk3b1hPRmNa..."
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6wZBVV95cUxOSUV4VjZTaHFVb0JoUGRuU1BpbldJbmFET3lvUlBqMUt1Vk52NXpyN0l4Q0hhdVRCYTZl..."
+    },
+    {
+      "id": "news-w2phkct",
+      "province": "bangkok",
+      "title": "เช็ก! กรมทางหลวง อัปเดต น้ำท่วมถนน 22 จังหวัด รถผ่านไม่ได้ 41 แห่ง",
+      "date": "Sat, 03 Oct 2026 07:00:00 GMT",
+      "source": "bangkokbiznews",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBTNVFKWkU5SjZhTHZ1dW5wZjc3U29zR3J0Qmk1TUJKc203T09iY1Joa2x1OVpwbDdIOWlGTjFuYTYtU2ltakFqXzNad25vYjJZcWlyVWxNdnlfNDFQaEVtbWFrMDU0UQ?oc=5",
+      "level": "info",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTFBTNVFKWkU5SjZhTHZ1dW5wZjc3U29zR3J0Qmk1TUJKc203T09iY1Joa2x1OVpwbDdIOWlG..."
     }
   ]
 }
